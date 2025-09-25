@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #e58411;
+  --color-secondary: #1e1e1e;
+  --color-secondary-Bg: #f7f7f7;
+  --font-primary: "Poppins", "sans-serif";
+}
+
+.section-container {
+  @apply max-w-screen-2xl container mx-auto py-6 px-4;
+}
+
